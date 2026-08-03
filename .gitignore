@@ -1,0 +1,13 @@
+# Python geçici dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Yüklenen yerel dokümanlar ve vektör veritabanı
+uploads/
+chroma_db/
+
+# Ortam değişkenleri / Gizli anahtarlar
+.env
